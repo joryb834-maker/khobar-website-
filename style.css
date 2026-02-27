@@ -1,0 +1,28 @@
+body{
+  background-color:#F2F0DC;
+  font-family:Tahoma;
+  text-align:center;
+  margin:20px;
+}
+
+h1{
+  color:#116317;
+  font-size:40px;
+  font-weight:bold;
+}
+
+h2{
+  color:#68C8D9;
+  font-size:30px;
+}
+
+p{
+  color:#599463;
+  font-size:25px;
+  line-height:1.8;
+}
+img{
+  width:500px;
+  margin:15px;
+  border-radius:10px;
+}
